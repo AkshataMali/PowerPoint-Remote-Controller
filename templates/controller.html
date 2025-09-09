@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PPT Controller</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body class="bg-image">
+    <div class="controller-container">
+      <h2>Welcome, {{ username }}!</h2>
+      <form method="POST">
+        <button class="btn start" name="action" value="start">
+          Start Slideshow
+        </button>
+        <button class="btn stop" name="action" value="stop">
+          Stop Slideshow
+        </button>
+        <button class="btn next" name="action" value="next">Next Slide</button>
+        <button class="btn prev" name="action" value="prev">
+          Previous Slide
+        </button>
+      </form>
+      <a href="/logout" class="logout">Logout</a>
+    </div>
+  </body>
+</html>

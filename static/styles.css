@@ -1,0 +1,78 @@
+body.bg-image {
+    min-height: 100vh;
+    background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1500&q=80') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.login-container, .controller-container {
+    background: rgba(255,255,255,0.90);
+    padding: 2rem 2.5rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px 0 rgba(31,38,135,0.37);
+    text-align: center;
+    min-width: 300px;
+}
+
+h2 {
+    margin-bottom: 1.5rem;
+    color: #222;
+}
+
+input[type="text"], input[type="password"] {
+    width: 90%;
+    padding: 0.7rem;
+    margin: 0.5rem 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+button[type="submit"], .btn {
+    width: 100%;
+    padding: 0.8rem;
+    margin: 0.5rem 0;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn.start { background: #27ae60; color: #fff; }
+.btn.start:hover { background: #219150; }
+
+.btn.stop { background: #e74c3c; color: #fff; }
+.btn.stop:hover { background: #c0392b; }
+
+.btn.next { background: #2980d9; color: #fff; }
+.btn.next:hover { background: #1c5fa8; }
+
+.btn.prev { background: #f1c40f; color: #222; }
+.btn.prev:hover { background: #d4ac0d; }
+
+.flash {
+    color: #e74c3c;
+    margin-bottom: 1rem;
+}
+
+.logout {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #555;
+    text-decoration: underline;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+    .login-container, .controller-container {
+        min-width: 90vw;
+        padding: 1.2rem 0.5rem;
+    }
+    h2 { font-size: 1.3rem; }
+    button, input { font-size: 1rem; }
+}
